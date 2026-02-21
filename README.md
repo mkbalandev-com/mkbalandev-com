@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi 👋 I'm Karthigai Balan
 
-<!--
-**mkbalandev-com/mkbalandev-com** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Java Backend Developer  
+ Specializing in Spring Boot & REST API Development  
+ Transitioning from Full Stack Trainer to Product Developer  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Tech Stack :
+
+# Backend
+- Java
+- Spring Boot
+- JPA / Hibernate
+- Servlet
+- REST APIs
+- JWT Authentication
+
+# Frontend
+- HTML
+- CSS
+- JavaScript
+- React
+- Tailwind CSS
+- Bootstrap
+
+# Database
+- MySQL
+- MongoDB
+
+# Tools
+- Git & GitHub
+- Postman
+- Maven
+
+---
+
+# Current Focus
+- Building production-ready backend applications
+- Writing clean & scalable code
+- Improving Data Structures & Problem Solving
+- Preparing for 6+ LPA backend roles
+
+---
+
+## 🌍 Long Term Goal
+To work in a product-based company and pursue backend opportunities in the UK
