@@ -21,12 +21,10 @@
 - CSS
 - JavaScript
 - React
-- Tailwind CSS
 - Bootstrap
 
 # Database
 - MySQL
-- MongoDB
 
 # Tools
 - Git & GitHub
